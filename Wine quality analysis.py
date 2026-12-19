@@ -58,8 +58,14 @@ xgb_probs = xgb.predict_proba(x_test)
 
 print("XGB ROC-AUC:", roc_auc_score(y_test, xgb_probs, multi_class = 'ovo'))
 
-answers = xgb.predict( np.array([8.9,0.875,3.45,0.08800000000000001,4.0,14.0,0.9994,3.44,0.52,11.5]).reshape(1, -1) )
+answers = xgb.predict( np.array([10.2,0.49,2.9,0.07200000000000001,10.0,26.0,0.9968,3.16,0.78,12.5]).reshape(1, -1) ) #7
+print(answers + 3)
+
+answers = randomforest_model.predict( np.array([10.2,0.49,2.9,0.07200000000000001,10.0,26.0,0.9968,3.16,0.78,12.5]).reshape(1, -1) ) #7
 print(answers)
 
-answers = randomforest_model.predict( np.array([8.9,0.875,3.45,0.08800000000000001,4.0,14.0,0.9994,3.44,0.52,11.5]).reshape(1, -1) )
-print(answers)
+answers = xgb.predict( np.array([7.7,0.27,3.5,0.358,5.0,10.0,0.9972,3.25,1.08,9.9]).reshape(1, -1) ) #7
+print(answers + 3)
+
+answers = xgb.predict( np.array([6.9,0.685,2.5,0.105,22.0,37.0,0.9966,3.46,0.57,10.6]).reshape(1, -1) )
+print(answers + 3)
